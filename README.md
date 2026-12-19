@@ -1,6 +1,6 @@
 # SlackBot
 
-This is a bot made for Slack, It has a singular slash command called /furretblackjack, I will not ruin the suprise for people who want to test him.
+This is a bot made for Slack, It has a singular slash command called /furretblackjack, I will not ruin the surprise for people who want to test him.
 
 2 phrase words to get him to say something
 "17 black"
